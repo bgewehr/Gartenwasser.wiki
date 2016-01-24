@@ -11,6 +11,7 @@ The unit consists of the following parts:
 * Hose connector: http://www.amazon.de/gp/aw/d/B00JGN7LJ0
 * Sealing tape: http://www.amazon.de/gp/aw/d/B005DRE1Q4
 * Some PVC - tube angles: http://m.ebay.de/itm/321628181939
+* Case: [long link to Pollin.de](http://www.pollin.de/shop/dt/MzE4OTM1OTk-/Bauelemente_Bauteile/Gehaeuse/Kunststoffgehaeuse_BOPLA_RegloCard_Plus_RCP_310_F.html)
 
 Software-parts:
 ------
