@@ -14,6 +14,8 @@ There is an [issue](https://github.com/bgewehr/Gartenwasser/issues/2) with the i
 
 ![](https://cloud.githubusercontent.com/assets/4056277/12535779/b336cb76-c28e-11e5-8717-56a64372fcd5.jpg)
 
+The hoses were simply connected by standard hose connectors:
+![hose connectors](https://cloud.githubusercontent.com/assets/4056277/12536272/be3b846e-c2a0-11e5-84e5-a8fe6ec0b23a.jpg)
 
 I can control the unit by several devices, including my smartphone using SmartVISU:
 ![SmartVISU](https://cloud.githubusercontent.com/assets/4056277/12535946/504e398e-c295-11e5-9f3d-e501b13abedd.png)
