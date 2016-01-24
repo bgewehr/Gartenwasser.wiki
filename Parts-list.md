@@ -16,7 +16,6 @@ Software-parts:
 Raspian
 MQTT-Broker: http://mosquitto.org/
 MQTT-Client for GPIO control: https://github.com/sumnerboy12/mqtt-gpio-monitor
-
 Logging-daemon for the consumption logging: https://github.com/volkszaehler/vzlogger
 Data logger (another Pi with USB HDD): http://volkszaehler.org/
 Central home control unit (on a Bananapi with SSD): http://fhem.de
